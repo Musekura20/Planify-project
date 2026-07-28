@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Task Manager</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Student Task Manager</h1>
+        <p class="welcome">Welcome, Queen Joybug 👋</p>
+      </header>
+
+      <section class="summary">
+        <p>Pending Tasks: <span>3</span></p>
+        <p>Completed Tasks: <span>2</span></p>
+      </section>
+
+      <section class="add-task">
+        <button id="addTaskBtn">+ Add Task</button>
+      </section>
+
+      <section class="pending">
+        <h2>📌 Pending Tasks</h2>
+
+        <div class="task-card">
+          <h3>📖 Learn HTML</h3>
+          <p>Due: Today</p>
+          <p>Priority: High</p>
+
+          <div class="buttons">
+            <button>✓ Complete</button>
+            <button>✏ Edit</button>
+            <button>🗑 Delete</button>
+          </div>
+        </div>
+
+        <div class="task-card">
+          <h3>📖 Learn CSS</h3>
+          <p>Due: Tomorrow</p>
+          <p>Priority: Medium</p>
+
+          <div class="buttons">
+            <button>✓ Complete</button>
+            <button>✏ Edit</button>
+            <button>🗑 Delete</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="completed">
+        <h2>✅ Completed Tasks</h2>
+
+        <div class="completed-task">
+          <p>✔ Learn Computer Basics</p>
+          <button>🗑 Delete</button>
+        </div>
+
+        <div class="completed-task">
+          <p>✔ Install VS Code</p>
+          <button>🗑 Delete</button>
+        </div>
+      </section>
+
+      <footer>
+        <button class="logout">Logout</button>
+      </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
